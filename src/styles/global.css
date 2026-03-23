@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy-900 text-slate-text;
+  }
+
+  h1 {
+    @apply font-serif;
+  }
+
+  h2 {
+    @apply font-serif;
+  }
+
+  h3 {
+    @apply font-serif;
+  }
+}

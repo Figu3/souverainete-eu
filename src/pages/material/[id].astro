@@ -1,0 +1,38 @@
+---
+import { getCollection, render } from 'astro:content';
+import Material from '../../layouts/Material.astro';
+import MaterialDetailClient from '../../islands/MaterialDetailClient.tsx';
+import { loadAllMaterials, loadMaterial } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('materials');
+  const allData = loadAllMaterials().sort((a, b) => a.name.localeCompare(b.name));
+
+  return entries.map((entry) => {
+    const idx = allData.findIndex((m) => m.id === entry.id);
+    return {
+      params: { id: entry.id },
+      props: {
+        entry,
+        materialData: loadMaterial(entry.id),
+        prevMaterial: idx > 0 ? { id: allData[idx - 1].id, name: allData[idx - 1].name } : null,
+        nextMaterial: idx < allData.length - 1 ? { id: allData[idx + 1].id, name: allData[idx + 1].name } : null,
+      },
+    };
+  });
+}
+
+const { entry, materialData, prevMaterial, nextMaterial } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<Material
+  name={materialData.name}
+  symbol={materialData.symbol}
+  category={materialData.category}
+  prevMaterial={prevMaterial}
+  nextMaterial={nextMaterial}
+>
+  <Content />
+  <MaterialDetailClient slot="charts" client:load material={materialData} />
+</Material>

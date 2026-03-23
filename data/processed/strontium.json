@@ -1,0 +1,58 @@
+{
+  "id": "strontium",
+  "name": "Strontium",
+  "symbol": "Sr",
+  "category": "other_strategic",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 2.6,
+    "economic_importance": 2.5
+  },
+  "uses": [
+    { "sector": "Ceramic ferrite magnets", "share_pct": 55 },
+    { "sector": "Pyrotechnics & signals", "share_pct": 12 },
+    { "sector": "Glass (CRT legacy, specialty)", "share_pct": 10 },
+    { "sector": "Zinc refining", "share_pct": 10 },
+    { "sector": "Drilling fluids (celestite)", "share_pct": 8 },
+    { "sector": "Other", "share_pct": 5 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 560000,
+    "unit": "tonnes_celestite_ore",
+    "countries": [
+      { "country": "ES", "name": "Spain", "tonnes": 157000, "share_pct": 28.0 },
+      { "country": "IR", "name": "Iran", "tonnes": 120000, "share_pct": 21.4 },
+      { "country": "CN", "name": "China", "tonnes": 95000, "share_pct": 17.0 },
+      { "country": "MX", "name": "Mexico", "tonnes": 80000, "share_pct": 14.3 },
+      { "country": "AR", "name": "Argentina", "tonnes": 50000, "share_pct": 8.9 },
+      { "country": "OTHER", "name": "Other", "tonnes": 58000, "share_pct": 10.4 }
+    ],
+    "hhi": 1900,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 100,
+    "main_suppliers": [
+      { "country": "ES", "share_pct": 40 },
+      { "country": "MX", "share_pct": 20 },
+      { "country": "CN", "share_pct": 18 },
+      { "country": "OTHER", "share_pct": 22 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits in metropolitan France"],
+    "main_consumers": ["Ferrite magnet manufacturers, pyrotechnics industry"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 560000,
+    "projected_2030_tonnes": 650000,
+    "projected_2050_tonnes": 800000,
+    "growth_factor": 1.4,
+    "driver": "Ferrite magnets for EV motors (low-cost alternative), pyrotechnics",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

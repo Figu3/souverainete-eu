@@ -1,0 +1,55 @@
+{
+  "id": "magnesium",
+  "name": "Magnesium",
+  "symbol": "Mg",
+  "category": "industrial",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 4.4,
+    "economic_importance": 3.7
+  },
+  "uses": [
+    { "sector": "Aluminum alloys", "share_pct": 42 },
+    { "sector": "Die casting", "share_pct": 33 },
+    { "sector": "Desulphurization of steel", "share_pct": 12 },
+    { "sector": "Other (chemicals, cathodic protection)", "share_pct": 13 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 1100000,
+    "unit": "tonnes_mg_metal",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 990000, "share_pct": 90.0 },
+      { "country": "RU", "name": "Russia", "tonnes": 33000, "share_pct": 3.0 },
+      { "country": "IL", "name": "Israel", "tonnes": 22000, "share_pct": 2.0 },
+      { "country": "TR", "name": "Turkey", "tonnes": 17000, "share_pct": 1.5 },
+      { "country": "KZ", "name": "Kazakhstan", "tonnes": 16000, "share_pct": 1.5 },
+      { "country": "OTHER", "name": "Other", "tonnes": 22000, "share_pct": 2.0 }
+    ],
+    "hhi": 8100,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 93,
+    "main_suppliers": [
+      { "country": "CN", "share_pct": 87 },
+      { "country": "IL", "share_pct": 5 },
+      { "country": "OTHER", "share_pct": 8 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits; historically produced magnesium from seawater (now ceased)"],
+    "main_consumers": ["Automotive (PSA Stellantis, Renault — Mg alloy die castings), aluminium smelters"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 1100000,
+    "projected_2030_tonnes": 1400000,
+    "projected_2050_tonnes": 2000000,
+    "growth_factor": 1.8,
+    "driver": "Automotive lightweighting, aluminum alloys, green steel",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

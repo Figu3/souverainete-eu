@@ -1,0 +1,58 @@
+{
+  "id": "pgm",
+  "name": "Platinum Group Metals",
+  "symbol": "Pt",
+  "category": "pgm",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 4.0,
+    "economic_importance": 4.5
+  },
+  "uses": [
+    { "sector": "Autocatalysts (catalytic converters)", "share_pct": 42 },
+    { "sector": "Jewellery", "share_pct": 22 },
+    { "sector": "Industrial (chemicals, glass, electronics)", "share_pct": 18 },
+    { "sector": "Investment", "share_pct": 8 },
+    { "sector": "Hydrogen fuel cells", "share_pct": 5 },
+    { "sector": "Other", "share_pct": 5 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 400,
+    "unit": "tonnes_pgm_total",
+    "countries": [
+      { "country": "ZA", "name": "South Africa", "tonnes": 280, "share_pct": 70.0 },
+      { "country": "RU", "name": "Russia", "tonnes": 52, "share_pct": 13.0 },
+      { "country": "ZW", "name": "Zimbabwe", "tonnes": 32, "share_pct": 8.0 },
+      { "country": "CA", "name": "Canada", "tonnes": 16, "share_pct": 4.0 },
+      { "country": "US", "name": "United States", "tonnes": 12, "share_pct": 3.0 },
+      { "country": "OTHER", "name": "Other", "tonnes": 8, "share_pct": 2.0 }
+    ],
+    "hhi": 5200,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 98,
+    "main_suppliers": [
+      { "country": "ZA", "share_pct": 71 },
+      { "country": "RU", "share_pct": 11 },
+      { "country": "ZW", "share_pct": 7 },
+      { "country": "OTHER", "share_pct": 11 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits in metropolitan France"],
+    "main_consumers": ["BASF (autocatalysts — Magny-Vernois), Heraeus (recycling), hydrogen (Air Liquide)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 400,
+    "projected_2030_tonnes": 480,
+    "projected_2050_tonnes": 700,
+    "growth_factor": 1.8,
+    "driver": "Hydrogen fuel cells, autocatalysts, green hydrogen electrolysis",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

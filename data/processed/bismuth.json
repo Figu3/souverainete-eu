@@ -1,0 +1,56 @@
+{
+  "id": "bismuth",
+  "name": "Bismuth",
+  "symbol": "Bi",
+  "category": "other_strategic",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 3.8,
+    "economic_importance": 2.8
+  },
+  "uses": [
+    { "sector": "Pharmaceuticals & cosmetics", "share_pct": 32 },
+    { "sector": "Chemicals (catalysts, pigments)", "share_pct": 28 },
+    { "sector": "Low-melting alloys & solders", "share_pct": 20 },
+    { "sector": "Metallurgical additives (free-machining)", "share_pct": 12 },
+    { "sector": "Other", "share_pct": 8 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 20000,
+    "unit": "tonnes_bi_refinery",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 16000, "share_pct": 80.0 },
+      { "country": "VN", "name": "Vietnam", "tonnes": 1400, "share_pct": 7.0 },
+      { "country": "MX", "name": "Mexico", "tonnes": 1000, "share_pct": 5.0 },
+      { "country": "JP", "name": "Japan", "tonnes": 600, "share_pct": 3.0 },
+      { "country": "OTHER", "name": "Other", "tonnes": 1000, "share_pct": 5.0 }
+    ],
+    "hhi": 6500,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 100,
+    "main_suppliers": [
+      { "country": "CN", "share_pct": 75 },
+      { "country": "VN", "share_pct": 10 },
+      { "country": "MX", "share_pct": 7 },
+      { "country": "OTHER", "share_pct": 8 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits in metropolitan France"],
+    "main_consumers": ["Pharmaceutical sector (Sanofi — bismuth subsalicylate), metallurgy (lead-free solder)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 20000,
+    "projected_2030_tonnes": 25000,
+    "projected_2050_tonnes": 35000,
+    "growth_factor": 1.8,
+    "driver": "Lead replacement in solders, pharmaceuticals, nuclear shielding",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "rare-earths",
+  "name": "Rare Earths",
+  "symbol": "REE",
+  "category": "rare_earths",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 4.8,
+    "economic_importance": 4.4
+  },
+  "uses": [
+    { "sector": "Permanent magnets (wind turbines, EVs)", "share_pct": 38 },
+    { "sector": "Catalysts (automotive, petroleum)", "share_pct": 23 },
+    { "sector": "Glass & ceramics polishing", "share_pct": 13 },
+    { "sector": "Metallurgy (alloys, batteries)", "share_pct": 12 },
+    { "sector": "Phosphors & luminescence", "share_pct": 5 },
+    { "sector": "Other", "share_pct": 9 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 350000,
+    "unit": "tonnes_reo",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 245000, "share_pct": 70.0 },
+      { "country": "MM", "name": "Myanmar", "tonnes": 31000, "share_pct": 8.9 },
+      { "country": "US", "name": "United States", "tonnes": 25000, "share_pct": 7.1 },
+      { "country": "AU", "name": "Australia", "tonnes": 18000, "share_pct": 5.1 },
+      { "country": "TH", "name": "Thailand", "tonnes": 7200, "share_pct": 2.1 },
+      { "country": "IN", "name": "India", "tonnes": 6000, "share_pct": 1.7 },
+      { "country": "OTHER", "name": "Other", "tonnes": 17800, "share_pct": 5.1 }
+    ],
+    "hhi": 5200,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 98,
+    "main_suppliers": [
+      { "country": "CN", "share_pct": 93 },
+      { "country": "US", "share_pct": 3 },
+      { "country": "OTHER", "share_pct": 4 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits currently identified in metropolitan France"],
+    "main_consumers": ["Permanent magnets (Valeo, Schneider Electric), catalysts (Solvay), defence (Thales)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 350000,
+    "projected_2030_tonnes": 560000,
+    "projected_2050_tonnes": 2450000,
+    "growth_factor": 7.0,
+    "driver": "Permanent magnets for wind turbines, EV motors, robotics",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

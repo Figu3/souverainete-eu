@@ -1,0 +1,57 @@
+{
+  "id": "boron",
+  "name": "Boron",
+  "symbol": "B",
+  "category": "industrial",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 3.2,
+    "economic_importance": 3.4
+  },
+  "uses": [
+    { "sector": "Glass & fiberglass", "share_pct": 46 },
+    { "sector": "Ceramics & enamels", "share_pct": 15 },
+    { "sector": "Agriculture (micronutrient)", "share_pct": 14 },
+    { "sector": "Detergents & bleach", "share_pct": 12 },
+    { "sector": "Metallurgy & alloys", "share_pct": 6 },
+    { "sector": "Other", "share_pct": 7 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 4200000,
+    "unit": "tonnes_b2o3_content",
+    "countries": [
+      { "country": "TR", "name": "Turkey", "tonnes": 2860000, "share_pct": 68.1 },
+      { "country": "US", "name": "United States", "tonnes": 580000, "share_pct": 13.8 },
+      { "country": "CL", "name": "Chile", "tonnes": 290000, "share_pct": 6.9 },
+      { "country": "RU", "name": "Russia", "tonnes": 210000, "share_pct": 5.0 },
+      { "country": "CN", "name": "China", "tonnes": 130000, "share_pct": 3.1 },
+      { "country": "OTHER", "name": "Other", "tonnes": 130000, "share_pct": 3.1 }
+    ],
+    "hhi": 4900,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 100,
+    "main_suppliers": [
+      { "country": "TR", "share_pct": 90 },
+      { "country": "US", "share_pct": 5 },
+      { "country": "OTHER", "share_pct": 5 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits in metropolitan France"],
+    "main_consumers": ["Saint-Gobain (glass, fiberglass), Arkema (boron chemicals)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 4200000,
+    "projected_2030_tonnes": 5000000,
+    "projected_2050_tonnes": 6500000,
+    "growth_factor": 1.5,
+    "driver": "Fiberglass for wind turbines, insulation, boron-doped semiconductors",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

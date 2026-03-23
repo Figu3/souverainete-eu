@@ -1,0 +1,60 @@
+{
+  "id": "titanium",
+  "name": "Titanium",
+  "symbol": "Ti",
+  "category": "industrial",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 3.0,
+    "economic_importance": 3.9
+  },
+  "uses": [
+    { "sector": "Pigments (TiO2 — paints, plastics)", "share_pct": 85 },
+    { "sector": "Aerospace (titanium metal)", "share_pct": 5 },
+    { "sector": "Welding rod coatings", "share_pct": 4 },
+    { "sector": "Other", "share_pct": 6 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 8800000,
+    "unit": "tonnes_tio2_concentrate",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 2640000, "share_pct": 30.0 },
+      { "country": "MZ", "name": "Mozambique", "tonnes": 1320000, "share_pct": 15.0 },
+      { "country": "ZA", "name": "South Africa", "tonnes": 1100000, "share_pct": 12.5 },
+      { "country": "AU", "name": "Australia", "tonnes": 880000, "share_pct": 10.0 },
+      { "country": "CA", "name": "Canada", "tonnes": 660000, "share_pct": 7.5 },
+      { "country": "SN", "name": "Senegal", "tonnes": 550000, "share_pct": 6.3 },
+      { "country": "UA", "name": "Ukraine", "tonnes": 440000, "share_pct": 5.0 },
+      { "country": "NO", "name": "Norway", "tonnes": 350000, "share_pct": 4.0 },
+      { "country": "OTHER", "name": "Other", "tonnes": 860000, "share_pct": 9.8 }
+    ],
+    "hhi": 1600,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 100,
+    "main_suppliers": [
+      { "country": "ZA", "share_pct": 22 },
+      { "country": "NO", "share_pct": 18 },
+      { "country": "AU", "share_pct": 15 },
+      { "country": "CA", "share_pct": 12 },
+      { "country": "OTHER", "share_pct": 33 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits in metropolitan France"],
+    "main_consumers": ["Tronox (pigments — Thann plant), Safran & Airbus (titanium metal for aerospace)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 8800000,
+    "projected_2030_tonnes": 10500000,
+    "projected_2050_tonnes": 14000000,
+    "growth_factor": 1.6,
+    "driver": "Pigments demand, aerospace titanium metal, hydrogen electrolysis",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "nickel",
+  "name": "Nickel",
+  "symbol": "Ni",
+  "category": "battery_materials",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 2.8,
+    "economic_importance": 3.8
+  },
+  "uses": [
+    { "sector": "Stainless steel", "share_pct": 65 },
+    { "sector": "Batteries (EV)", "share_pct": 15 },
+    { "sector": "Alloys & superalloys", "share_pct": 8 },
+    { "sector": "Plating", "share_pct": 6 },
+    { "sector": "Other", "share_pct": 6 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 3600000,
+    "unit": "tonnes_contained_ni",
+    "countries": [
+      { "country": "ID", "name": "Indonesia", "tonnes": 1800000, "share_pct": 50.0 },
+      { "country": "PH", "name": "Philippines", "tonnes": 400000, "share_pct": 11.1 },
+      { "country": "RU", "name": "Russia", "tonnes": 220000, "share_pct": 6.1 },
+      { "country": "NC", "name": "New Caledonia", "tonnes": 190000, "share_pct": 5.3 },
+      { "country": "AU", "name": "Australia", "tonnes": 160000, "share_pct": 4.4 },
+      { "country": "CA", "name": "Canada", "tonnes": 140000, "share_pct": 3.9 },
+      { "country": "CN", "name": "China", "tonnes": 120000, "share_pct": 3.3 },
+      { "country": "BR", "name": "Brazil", "tonnes": 100000, "share_pct": 2.8 },
+      { "country": "OTHER", "name": "Other", "tonnes": 470000, "share_pct": 13.1 }
+    ],
+    "hhi": 2800,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 44,
+    "main_suppliers": [
+      { "country": "RU", "share_pct": 24 },
+      { "country": "ID", "share_pct": 18 },
+      { "country": "FI", "share_pct": 15 },
+      { "country": "NC", "share_pct": 12 },
+      { "country": "OTHER", "share_pct": 31 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["New Caledonia (overseas territory — SLN/Eramet, Prony Resources, KNS)"],
+    "main_consumers": ["Eramet (refining), Aubert & Duval (superalloys), Aperam (stainless steel)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 3600000,
+    "projected_2030_tonnes": 4800000,
+    "projected_2050_tonnes": 6500000,
+    "growth_factor": 1.8,
+    "driver": "EV batteries (high-nickel cathodes), stainless steel",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

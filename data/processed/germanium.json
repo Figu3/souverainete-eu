@@ -1,0 +1,57 @@
+{
+  "id": "germanium",
+  "name": "Germanium",
+  "symbol": "Ge",
+  "category": "electronics",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 4.3,
+    "economic_importance": 3.8
+  },
+  "uses": [
+    { "sector": "Fiber optics", "share_pct": 35 },
+    { "sector": "Infrared optics (defence, thermal imaging)", "share_pct": 30 },
+    { "sector": "PET catalysts", "share_pct": 15 },
+    { "sector": "Semiconductors & solar", "share_pct": 12 },
+    { "sector": "Other", "share_pct": 8 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 180,
+    "unit": "tonnes_refined_ge",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 108, "share_pct": 60.0 },
+      { "country": "BE", "name": "Belgium", "tonnes": 25, "share_pct": 13.9 },
+      { "country": "CA", "name": "Canada", "tonnes": 18, "share_pct": 10.0 },
+      { "country": "RU", "name": "Russia", "tonnes": 10, "share_pct": 5.6 },
+      { "country": "JP", "name": "Japan", "tonnes": 8, "share_pct": 4.4 },
+      { "country": "OTHER", "name": "Other", "tonnes": 11, "share_pct": 6.1 }
+    ],
+    "hhi": 4000,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 64,
+    "main_suppliers": [
+      { "country": "CN", "share_pct": 46 },
+      { "country": "CA", "share_pct": 15 },
+      { "country": "RU", "share_pct": 10 },
+      { "country": "OTHER", "share_pct": 29 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits; small recycling from optical scrap"],
+    "main_consumers": ["Umicore (recycling, Belgium-based but EU), Thales (IR optics), telecom fiber producers"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 180,
+    "projected_2030_tonnes": 250,
+    "projected_2050_tonnes": 400,
+    "growth_factor": 2.2,
+    "driver": "Fiber optic expansion, defence IR systems, satellite solar cells",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

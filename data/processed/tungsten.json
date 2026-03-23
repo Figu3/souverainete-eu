@@ -1,0 +1,58 @@
+{
+  "id": "tungsten",
+  "name": "Tungsten",
+  "symbol": "W",
+  "category": "industrial",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 4.2,
+    "economic_importance": 4.0
+  },
+  "uses": [
+    { "sector": "Cemented carbides (cutting tools)", "share_pct": 60 },
+    { "sector": "Mill products (wire, rod, sheet)", "share_pct": 15 },
+    { "sector": "Alloys & steels", "share_pct": 12 },
+    { "sector": "Chemicals & catalysts", "share_pct": 8 },
+    { "sector": "Other", "share_pct": 5 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 100000,
+    "unit": "tonnes_w_content",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 85000, "share_pct": 85.0 },
+      { "country": "VN", "name": "Vietnam", "tonnes": 5000, "share_pct": 5.0 },
+      { "country": "RU", "name": "Russia", "tonnes": 2200, "share_pct": 2.2 },
+      { "country": "RW", "name": "Rwanda", "tonnes": 1500, "share_pct": 1.5 },
+      { "country": "BO", "name": "Bolivia", "tonnes": 1400, "share_pct": 1.4 },
+      { "country": "AT", "name": "Austria", "tonnes": 1200, "share_pct": 1.2 },
+      { "country": "OTHER", "name": "Other", "tonnes": 3700, "share_pct": 3.7 }
+    ],
+    "hhi": 7300,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 95,
+    "main_suppliers": [
+      { "country": "CN", "share_pct": 50 },
+      { "country": "RU", "share_pct": 15 },
+      { "country": "VN", "share_pct": 10 },
+      { "country": "OTHER", "share_pct": 25 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["Historical deposits in Pyrénées (Salau mine — closed, restart exploration by Variscan Mines)"],
+    "main_consumers": ["Sandvik Coromant, Seco Tools, Eramet (hard metals), defence (armour-piercing)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 100000,
+    "projected_2030_tonnes": 120000,
+    "projected_2050_tonnes": 150000,
+    "growth_factor": 1.5,
+    "driver": "Advanced manufacturing, defence applications, hard metals",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

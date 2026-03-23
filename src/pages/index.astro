@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadAllMaterials } from '../lib/data';
+import DashboardClient from '../islands/DashboardClient.tsx';
+
+const materials = loadAllMaterials();
+---
+
+<Base title="Critical Raw Materials Dashboard">
+  <section class="text-center mb-10">
+    <h1 class="text-gold text-4xl font-serif mb-4">Europe's Critical Dependencies</h1>
+    <p class="text-slate-muted max-w-2xl mx-auto">
+      The EU depends on imports for almost all of its strategic raw materials.
+      This dashboard tracks 16 critical minerals — their sources, risks, and Europe's plans to secure supply.
+    </p>
+  </section>
+  <DashboardClient client:load materials={materials} />
+</Base>

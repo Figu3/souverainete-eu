@@ -1,0 +1,57 @@
+{
+  "id": "silicon-metal",
+  "name": "Silicon Metal",
+  "symbol": "Si",
+  "category": "electronics",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 2.9,
+    "economic_importance": 3.5
+  },
+  "uses": [
+    { "sector": "Aluminum alloys", "share_pct": 40 },
+    { "sector": "Silicones (chemicals)", "share_pct": 30 },
+    { "sector": "Semiconductors & solar-grade silicon", "share_pct": 18 },
+    { "sector": "Other", "share_pct": 12 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 3700000,
+    "unit": "tonnes_si_metal",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 2590000, "share_pct": 70.0 },
+      { "country": "BR", "name": "Brazil", "tonnes": 296000, "share_pct": 8.0 },
+      { "country": "NO", "name": "Norway", "tonnes": 222000, "share_pct": 6.0 },
+      { "country": "FR", "name": "France", "tonnes": 130000, "share_pct": 3.5 },
+      { "country": "US", "name": "United States", "tonnes": 120000, "share_pct": 3.2 },
+      { "country": "IN", "name": "India", "tonnes": 85000, "share_pct": 2.3 },
+      { "country": "OTHER", "name": "Other", "tonnes": 257000, "share_pct": 6.9 }
+    ],
+    "hhi": 5100,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 64,
+    "main_suppliers": [
+      { "country": "CN", "share_pct": 34 },
+      { "country": "NO", "share_pct": 23 },
+      { "country": "BR", "share_pct": 18 },
+      { "country": "OTHER", "share_pct": 25 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": true,
+    "known_deposits": ["Ferropem/Ferroglobe plants (Savoie — Château-Feuillet, Livet-et-Gavet)"],
+    "main_consumers": ["Ferroglobe (smelting), Elkem (silicones), photovoltaic industry"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 3700000,
+    "projected_2030_tonnes": 4800000,
+    "projected_2050_tonnes": 7000000,
+    "growth_factor": 1.9,
+    "driver": "Solar PV expansion, semiconductors, silicone chemicals",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

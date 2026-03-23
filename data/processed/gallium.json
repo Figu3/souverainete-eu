@@ -1,0 +1,55 @@
+{
+  "id": "gallium",
+  "name": "Gallium",
+  "symbol": "Ga",
+  "category": "electronics",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 4.5,
+    "economic_importance": 4.2
+  },
+  "uses": [
+    { "sector": "Integrated circuits (GaAs, GaN)", "share_pct": 55 },
+    { "sector": "LED & optoelectronics", "share_pct": 25 },
+    { "sector": "Solar cells (CIGS)", "share_pct": 10 },
+    { "sector": "Alloys & research", "share_pct": 5 },
+    { "sector": "Other", "share_pct": 5 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 600,
+    "unit": "tonnes_primary_gallium",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 590, "share_pct": 98.3 },
+      { "country": "JP", "name": "Japan", "tonnes": 3, "share_pct": 0.5 },
+      { "country": "KR", "name": "South Korea", "tonnes": 3, "share_pct": 0.5 },
+      { "country": "OTHER", "name": "Other", "tonnes": 4, "share_pct": 0.7 }
+    ],
+    "hhi": 9660,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 98,
+    "main_suppliers": [
+      { "country": "CN", "share_pct": 71 },
+      { "country": "GB", "share_pct": 11 },
+      { "country": "US", "share_pct": 8 },
+      { "country": "OTHER", "share_pct": 10 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["By-product potential from alumina refining (historically produced at Gardanne)"],
+    "main_consumers": ["STMicroelectronics (semiconductors), Soitec (wafers), defence electronics (Thales)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 600,
+    "projected_2030_tonnes": 1000,
+    "projected_2050_tonnes": 1800,
+    "growth_factor": 3.0,
+    "driver": "5G infrastructure, GaN power electronics, defence systems",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

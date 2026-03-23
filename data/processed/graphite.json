@@ -1,0 +1,59 @@
+{
+  "id": "graphite",
+  "name": "Graphite",
+  "symbol": "C",
+  "category": "battery_materials",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 3.5,
+    "economic_importance": 3.7
+  },
+  "uses": [
+    { "sector": "Batteries (anodes)", "share_pct": 35 },
+    { "sector": "Refractories (steelmaking)", "share_pct": 30 },
+    { "sector": "Foundry facings & lubricants", "share_pct": 15 },
+    { "sector": "Brake linings & friction materials", "share_pct": 10 },
+    { "sector": "Other", "share_pct": 10 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 1800000,
+    "unit": "tonnes_natural_graphite",
+    "countries": [
+      { "country": "CN", "name": "China", "tonnes": 1170000, "share_pct": 65.0 },
+      { "country": "MZ", "name": "Mozambique", "tonnes": 170000, "share_pct": 9.4 },
+      { "country": "MG", "name": "Madagascar", "tonnes": 100000, "share_pct": 5.6 },
+      { "country": "BR", "name": "Brazil", "tonnes": 87000, "share_pct": 4.8 },
+      { "country": "KR", "name": "South Korea", "tonnes": 54000, "share_pct": 3.0 },
+      { "country": "IN", "name": "India", "tonnes": 50000, "share_pct": 2.8 },
+      { "country": "CA", "name": "Canada", "tonnes": 35000, "share_pct": 1.9 },
+      { "country": "OTHER", "name": "Other", "tonnes": 134000, "share_pct": 7.4 }
+    ],
+    "hhi": 4400,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 98,
+    "main_suppliers": [
+      { "country": "CN", "share_pct": 62 },
+      { "country": "MZ", "share_pct": 10 },
+      { "country": "BR", "share_pct": 8 },
+      { "country": "OTHER", "share_pct": 20 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits in metropolitan France"],
+    "main_consumers": ["Imerys (processing), battery gigafactories (ACC, Verkor — future demand)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 1800000,
+    "projected_2030_tonnes": 3200000,
+    "projected_2050_tonnes": 5000000,
+    "growth_factor": 2.8,
+    "driver": "EV battery anodes, energy storage systems",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

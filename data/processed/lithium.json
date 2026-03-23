@@ -1,0 +1,56 @@
+{
+  "id": "lithium",
+  "name": "Lithium",
+  "symbol": "Li",
+  "category": "battery_materials",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 3.2,
+    "economic_importance": 4.1
+  },
+  "uses": [
+    { "sector": "Batteries (EV & storage)", "share_pct": 74 },
+    { "sector": "Ceramics & glass", "share_pct": 14 },
+    { "sector": "Lubricants", "share_pct": 4 },
+    { "sector": "Other", "share_pct": 8 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 180000,
+    "unit": "tonnes_contained_li",
+    "countries": [
+      { "country": "AU", "name": "Australia", "tonnes": 86000, "share_pct": 47.8 },
+      { "country": "CL", "name": "Chile", "tonnes": 44000, "share_pct": 24.4 },
+      { "country": "CN", "name": "China", "tonnes": 33000, "share_pct": 18.3 },
+      { "country": "AR", "name": "Argentina", "tonnes": 9600, "share_pct": 5.3 },
+      { "country": "BR", "name": "Brazil", "tonnes": 4900, "share_pct": 2.7 },
+      { "country": "OTHER", "name": "Other", "tonnes": 2500, "share_pct": 1.4 }
+    ],
+    "hhi": 3200,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 100,
+    "main_suppliers": [
+      { "country": "CL", "share_pct": 78 },
+      { "country": "US", "share_pct": 8 },
+      { "country": "AU", "share_pct": 7 },
+      { "country": "OTHER", "share_pct": 7 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["Échassières (Allier) — Imerys, exploration/permitting phase"],
+    "main_consumers": ["Battery gigafactories (ACC Douvrin, Verkor Dunkirk)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 180000,
+    "projected_2030_tonnes": 500000,
+    "projected_2050_tonnes": 1500000,
+    "growth_factor": 8.3,
+    "driver": "EV batteries, grid-scale storage",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

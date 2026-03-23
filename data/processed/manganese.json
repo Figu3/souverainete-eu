@@ -1,0 +1,59 @@
+{
+  "id": "manganese",
+  "name": "Manganese",
+  "symbol": "Mn",
+  "category": "battery_materials",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 2.5,
+    "economic_importance": 3.6
+  },
+  "uses": [
+    { "sector": "Steel production", "share_pct": 72 },
+    { "sector": "Batteries", "share_pct": 10 },
+    { "sector": "Chemicals", "share_pct": 10 },
+    { "sector": "Aluminum alloys", "share_pct": 4 },
+    { "sector": "Other", "share_pct": 4 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 22000000,
+    "unit": "tonnes_ore",
+    "countries": [
+      { "country": "ZA", "name": "South Africa", "tonnes": 7700000, "share_pct": 35.0 },
+      { "country": "GA", "name": "Gabon", "tonnes": 4400000, "share_pct": 20.0 },
+      { "country": "AU", "name": "Australia", "tonnes": 3500000, "share_pct": 15.9 },
+      { "country": "CN", "name": "China", "tonnes": 1800000, "share_pct": 8.2 },
+      { "country": "GH", "name": "Ghana", "tonnes": 1300000, "share_pct": 5.9 },
+      { "country": "IN", "name": "India", "tonnes": 1100000, "share_pct": 5.0 },
+      { "country": "BR", "name": "Brazil", "tonnes": 800000, "share_pct": 3.6 },
+      { "country": "OTHER", "name": "Other", "tonnes": 1400000, "share_pct": 6.4 }
+    ],
+    "hhi": 2000,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 95,
+    "main_suppliers": [
+      { "country": "ZA", "share_pct": 45 },
+      { "country": "GA", "share_pct": 25 },
+      { "country": "BR", "share_pct": 10 },
+      { "country": "OTHER", "share_pct": 20 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["No significant deposits in metropolitan France"],
+    "main_consumers": ["ArcelorMittal (steel), Eramet (manganese alloys & processing)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 22000000,
+    "projected_2030_tonnes": 28000000,
+    "projected_2050_tonnes": 40000000,
+    "growth_factor": 1.8,
+    "driver": "Steel production, EV batteries (manganese-rich cathodes)",
+    "source": "IEA Critical Minerals 2024"
+  }
+}

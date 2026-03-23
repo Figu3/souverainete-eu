@@ -1,0 +1,60 @@
+{
+  "id": "cobalt",
+  "name": "Cobalt",
+  "symbol": "Co",
+  "category": "battery_materials",
+  "criticality": {
+    "eu_strategic": true,
+    "supply_risk": 3.6,
+    "economic_importance": 3.9
+  },
+  "uses": [
+    { "sector": "Batteries (EV & portable)", "share_pct": 59 },
+    { "sector": "Superalloys", "share_pct": 15 },
+    { "sector": "Hard metals (cemented carbides)", "share_pct": 9 },
+    { "sector": "Catalysts", "share_pct": 5 },
+    { "sector": "Magnets", "share_pct": 3 },
+    { "sector": "Other", "share_pct": 9 }
+  ],
+  "production": {
+    "year": 2024,
+    "total_tonnes": 230000,
+    "unit": "tonnes_contained_co",
+    "countries": [
+      { "country": "CD", "name": "Democratic Republic of the Congo", "tonnes": 167000, "share_pct": 72.6 },
+      { "country": "ID", "name": "Indonesia", "tonnes": 18000, "share_pct": 7.8 },
+      { "country": "RU", "name": "Russia", "tonnes": 9200, "share_pct": 4.0 },
+      { "country": "AU", "name": "Australia", "tonnes": 7500, "share_pct": 3.3 },
+      { "country": "PH", "name": "Philippines", "tonnes": 5800, "share_pct": 2.5 },
+      { "country": "CA", "name": "Canada", "tonnes": 3800, "share_pct": 1.7 },
+      { "country": "MG", "name": "Madagascar", "tonnes": 3200, "share_pct": 1.4 },
+      { "country": "OTHER", "name": "Other", "tonnes": 15500, "share_pct": 6.7 }
+    ],
+    "hhi": 5400,
+    "source": "USGS MCS 2025"
+  },
+  "eu_dependency": {
+    "import_reliance_pct": 86,
+    "main_suppliers": [
+      { "country": "CD", "share_pct": 68 },
+      { "country": "FI", "share_pct": 14 },
+      { "country": "RU", "share_pct": 5 },
+      { "country": "OTHER", "share_pct": 13 }
+    ],
+    "source": "RMIS 2023"
+  },
+  "france": {
+    "domestic_production": false,
+    "known_deposits": ["New Caledonia (nickel-cobalt laterites) — overseas territory"],
+    "main_consumers": ["Battery recycling (Eramet), aerospace alloys (Safran, Aubert & Duval)"],
+    "source": "BRGM 2024"
+  },
+  "demand_projections": {
+    "current_tonnes": 230000,
+    "projected_2030_tonnes": 390000,
+    "projected_2050_tonnes": 780000,
+    "growth_factor": 3.4,
+    "driver": "EV batteries, aerospace superalloys",
+    "source": "IEA Critical Minerals 2024"
+  }
+}
